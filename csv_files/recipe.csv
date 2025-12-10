@@ -1,0 +1,29 @@
+item_id,recipe_id,recipe_name,ing_id,qty
+pima010,1200,margherita,ING009,4
+pima010,1200,margherita,ING002,1
+pima010,1200,margherita,ING003,3
+pich010,1201,chicken,ING009,4
+pich010,1201,chicken,ING002,1
+pich010,1201,chicken,ING003,3
+pich010,1201,chicken,ING007,2
+piha010,1202,hawaiian,ING009,4
+piha010,1202,hawaiian,ING002,1
+piha010,1202,hawaiian,ING003,3
+piha010,1202,hawaiian,ING0011,2
+pifa010,1203,farm fresh,ING009,4
+pifa010,1203,farm fresh,ING002,1
+pifa010,1203,farm fresh,ING003,3
+pifa010,1203,farm fresh,ING004,2
+pipe010,1204,peri peri chilli,ING009,4
+pipe010,1204,peri peri chilli,ING002,1
+pipe010,1204,peri peri chilli,ING003,3
+pipe010,1204,peri peri chilli,ING001,1
+pipe010,1204,peri peri chilli,ING0010,2
+siga012,1205,garlic bread,ING003,2
+siga012,1205,garlic bread,ING005,1
+siga012,1205,garlic bread,ING006,1
+sich012,1206,chicken wings,ING007,5
+sich012,1206,chicken wings,ING001,1
+sich012,1206,chicken wings,ING002,1
+sich012,1207,cheese balls,ING009,3
+sich012,1207,cheese balls,ING003,2

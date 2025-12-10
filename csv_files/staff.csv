@@ -1,0 +1,17 @@
+staff_name,staff_id,position,hourly_rate
+John,WAIT41,waiter,8
+Alice,WAIT23,waiter,8
+Bob,WAIT76,waiter,8
+Eva,WAIT49,waiter,8
+David,WAIT78,waiter,8
+Michael,CHEF60,chef,10
+Sophia,CHEF83,chef,10
+Daniel,CHEF21,chef,10
+Olivia,CHEF52,chef,10
+James,CHEF32,chef,10
+Emma,MANA57,manager,10
+William,MANA63,manager,10
+Henry,CLEA96,cleaner,8
+Charlotte,CLEA93,cleaner,8
+Jack,CLEA64,cleaner,8
+Jill,CLEA61,cleaner,8

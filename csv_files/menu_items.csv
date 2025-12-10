@@ -1,0 +1,14 @@
+item_id,item_name,item_cat,item_price
+pima010,margherita,pizza,5
+pich010,chicken,pizza,9
+piha010,hawaiian,pizza,6
+pifa010,farm fresh,pizza,10
+pipe010,peri peri chilli,pizza,7
+drco011,coke,drinks,2
+drfa011,fanta,drinks,2
+drmo011,mountain dew,drinks,2
+drpe011,pepsi,drinks,2
+dr7u011,7up,drinks,2
+siga012,garlic bread,sides,4
+sich012,chicken wings,sides,6
+sich012,cheese balls,sides,5
